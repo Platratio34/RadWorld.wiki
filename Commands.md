@@ -20,7 +20,7 @@ The `/rads` command has 3 options for it's first parameter.
   
   
 # /rads global  
-> `/rads global <damage|recovery|radMultip|armorProt> {value}`  
+> `/rads global <damage|recovery|radMultip|armorProt> [value]`  
 ## Deal damage  
 > `/rads global damage <true|false>`  
 > Sets if damage is to be dealt to players.  

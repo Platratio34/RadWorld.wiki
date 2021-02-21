@@ -1,1 +1,3 @@
-Welcome to the RadWorld wiki!
+Welcome to the RadWorld wiki!  
+  
+List of commands

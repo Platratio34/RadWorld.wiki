@@ -1,3 +1,3 @@
 Welcome to the RadWorld wiki!  
   
-List of commands
+[List of Commands](https://github.com/Platratio34/RadWorld/wiki/Commands)

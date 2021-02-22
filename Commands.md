@@ -46,6 +46,3 @@ The `/rads` command has 3 options for it's first parameter.
 # /rads version  
 > `/rads version`  
 > Shows the version of the plugin  
-  
-***
-As of version 0.2.1

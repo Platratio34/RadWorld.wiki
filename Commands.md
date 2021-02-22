@@ -42,3 +42,10 @@ The `/rads` command has 3 options for it's first parameter.
 # /rads disable  
 > `/rads disable <true|dalse>`  
 > Sets if the plugin should be inactive  
+  
+# /rads version  
+> `/rads version`  
+> Shows the version of the plugin  
+  
+***
+As of version 0.2.1

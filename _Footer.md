@@ -1,1 +1,1 @@
-As of version 0.2.1-dev
+As of version 0.2.1
